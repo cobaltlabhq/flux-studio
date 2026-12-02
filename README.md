@@ -1,2 +1,5 @@
 # flux-studio
-Lightweight AWS utilities and helpers (flux-studio)
+
+Lightweight `AWS` utilities maintained by @cobaltlabhq.
+
+- Focus: Writes the changelog nobody asked for, then ships.
